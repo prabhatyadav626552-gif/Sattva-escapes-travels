@@ -1,0 +1,22 @@
+To use your own photo, save it here with one of these names:
+taj.jpg
+mp.jpg
+indore.jpg
+ujjain.jpg
+omkareshwar.jpg
+maheshwar.jpg
+mandu.jpg
+pachmarhi.jpg
+khajuraho.jpg
+varanasi.jpg
+jaipur.jpg
+kashmir.jpg
+goa.jpg
+kerala.jpg
+himachal.jpg
+uttarakhand.jpg
+diwali.jpg
+food.jpg
+hotel.jpg
+dance.jpg
+fort.jpg
